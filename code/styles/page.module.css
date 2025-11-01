@@ -1,0 +1,210 @@
+/* Estilos de página completamente en CSS puro */
+
+.mainContainer {
+  min-height: 100vh;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contentWrapper {
+  max-width: 448px;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+@media (max-width: 640px) {
+  .title {
+    font-size: 1.5rem;
+  }
+}
+
+.createButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--background);
+  color: var(--foreground);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.createButton:hover {
+  background-color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  .createButton {
+    padding: 0.35rem 0.5rem;
+  }
+
+  .createButton span {
+    display: none;
+  }
+}
+
+.cardContainer {
+  margin-bottom: 1.5rem;
+  position: relative;
+  height: 600px;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.buttonPass,
+.buttonLike {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 1.5rem;
+}
+
+.buttonPass {
+  background-color: transparent;
+  color: var(--muted-foreground);
+}
+
+.buttonPass:hover {
+  transform: scale(1.1);
+  border-color: var(--muted-foreground);
+}
+
+.buttonLike {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border: none;
+}
+
+.buttonLike:hover {
+  transform: scale(1.1);
+  background-color: #c23434;
+}
+
+.stats {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+.statsLikes {
+  margin-top: 0.5rem;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.endScreen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.endScreenContent {
+  text-align: center;
+  max-width: 448px;
+}
+
+.heartIcon {
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.heartIcon::before {
+  content: "";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  background-color: var(--primary);
+  border-radius: 50%;
+}
+
+.endScreenTitle {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--foreground);
+}
+
+.endScreenText {
+  color: var(--muted-foreground);
+  margin-bottom: 1.5rem;
+}
+
+.endScreenButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.buttonPrimary,
+.buttonSecondary {
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  border: none;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+}
+
+.buttonPrimary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.buttonPrimary:hover {
+  background-color: #c23434;
+}
+
+.buttonSecondary {
+  background-color: transparent;
+  color: var(--foreground);
+  border: 1px solid var(--border);
+}
+
+.buttonSecondary:hover {
+  background-color: var(--muted);
+}
+
+.endScreenStats {
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
